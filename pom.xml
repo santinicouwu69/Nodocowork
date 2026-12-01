@@ -8,7 +8,7 @@
 		<version>4.2.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.modelos</groupId>
+	<groupId>edu.modelos</groupId>
 	<artifactId>nodocowork</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>nodocowork</name>
